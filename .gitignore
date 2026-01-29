@@ -1,0 +1,24 @@
+# Build artifacts
+.build/
+DerivedData/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+
+# macOS
+.DS_Store
+*.swp
+*~
+
+# Distribution (large binaries)
+dist/*.dmg
+
+# Temporary files
+*.log
+*.tmp
+
+# IDE
+.idea/
+*.xcworkspace/
+
+# Keep dist folder structure but not DMGs
+dist/*.dmg
